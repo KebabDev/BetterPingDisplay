@@ -4,6 +4,7 @@
   "version": "${version}",
   "name": "BetterPingDisplay",
   "description": "Shows color-coded player ping in the tab list and above player names.",
+  "icon": "assets/betterpingdisplay/icon.png",
   "authors": ["kebab"],
   "contact": {
     "homepage": "https://modrinth.com/mod/betterpingdisplay",
