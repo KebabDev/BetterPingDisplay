@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "betterpingdisplay",
+  "version": "${version}",
+  "name": "BetterPingDisplay",
+  "description": "Shows color-coded player ping in the tab list and above player names.",
+  "authors": ["kebab"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/betterpingdisplay",
+    "sources": "https://modrinth.com/mod/betterpingdisplay"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.kebab.betterpingdisplay.BetterPingDisplay"]
+  },
+  "mixins": ["betterpingdisplay.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

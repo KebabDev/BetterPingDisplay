@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.kebab.betterpingdisplay.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "PlayerTabOverlayMixin",
+    "EntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
