@@ -1,5 +1,7 @@
 # BetterPingDisplay
 
+<img align="right" width="128" src="src/main/resources/assets/betterpingdisplay/icon.png" alt="BetterPingDisplay icon">
+
 Client-side Fabric mod that appends each player's current ping to their name in the tab list and above their head. Ping is green below 80 ms, yellow from 80–150 ms, and red above 150 ms. The separator stays white.
 
 ## Build
